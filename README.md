@@ -161,7 +161,7 @@ G3 (Final Grade)
 ## 1 Clone the Repository
 
 ```bash
-git clone https://github.com/Summaya12/Student_Performance_Prediction.git
+git clone https://github.com/Summaya12/Student-performance-prediction.git
 ```
 
 ## 2 Go to Project Folder
@@ -258,10 +258,14 @@ You can add screenshots here after running the project.
 
 Example:
 
-- Dataset Preview
-- Training Output
-- Prediction Result
-- Performance Graph
+- Dataset Preview<img width="1038" height="618" alt="image" src="https://github.com/user-attachments/assets/9d474a9a-73a4-4c59-8080-9d6b15b26820" />
+
+- Training Output<img width="870" height="603" alt="image" src="https://github.com/user-attachments/assets/56e40fb2-2a83-4524-889b-bb1637430d92" />
+
+- Prediction Result<img width="619" height="600" alt="image" src="https://github.com/user-attachments/assets/9bbed2e0-9acf-4982-9ffc-793e497dfc2a" />
+
+- Performance Graph<img width="599" height="575" alt="image" src="https://github.com/user-attachments/assets/c3b6a20f-48be-4336-a782-36d415d5b6b0" />
+
 
 ---
 
@@ -306,7 +310,7 @@ It helps others discover the project and motivates future improvements.
 ## 📬 Connect With Me
 
 
-- GitHub: https://github.com/YOUR-GITHUB-Summaya12
+- GitHub:https://github.com/Summaya12
 
 
 ---
