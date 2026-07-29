@@ -1,0 +1,7 @@
+STUDENT PERFORMANCE PREDICTION REPORT
+==================================================
+
+Mean Absolute Error: 1.18
+Mean Squared Error: 4.01
+Root Mean Squared Error: 2.00
+R2 Score: 0.80
